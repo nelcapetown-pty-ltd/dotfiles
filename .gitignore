@@ -1,7 +1,63 @@
-# OS
+# ── Windows ────────────────────────────────────────────────────────────────────
 Thumbs.db
-.DS_Store
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
 
-# Editor
+# ── macOS ──────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ── Linux ──────────────────────────────────────────────────────────────────────
+*~
+.fuse_hidden*
+.nfs*
+
+# ── Editors ────────────────────────────────────────────────────────────────────
 .vscode/
+.idea/
 *.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.swp
+*.swo
+*.[Ss]ublime-project
+*.[Ss]ublime-workspace
+
+# ── Logs & diagnostics ─────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Secrets & environment ──────────────────────────────────────────────────────
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# ── Node ───────────────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# ── Python ─────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# ── Build artefacts ────────────────────────────────────────────────────────────
+bin/
+obj/
+dist/
+build/
+out/
