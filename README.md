@@ -1,34 +1,17 @@
-<!-- Replace the ASCII mark below with your SVG brand mark:
-     <p align="center"><img src="docs/assets/nel-knot.svg" width="96" alt="Nel Cape Town recursive knot"/></p>
--->
+<p align="center">
+  <img src="docs/assets/RecursiveKnotLogo_Trademarked.svg" width="120" alt="Nel Cape Town recursive knot logo"/>
+</p>
 
-<pre align="center">
-  ╭──────╮  ╭──────╮
-  │ ╭────╯  ╰────╮ │
-  │ │              │ │
-  │ ╰────╮  ╭────╯ │
-  ╰────╮ ╰──╯ ╭────╯
-  ╭────╯ ╭──╮ ╰────╮
-  │ ╭────╯  ╰────╮ │
-  │ │              │ │
-  │ ╰────╮  ╭────╯ │
-  ╰──────╯  ╰──────╯
-</pre>
-
-<h1 align="center">nel cape town · dotfiles</h1>
+<h1 align="center">NelCapeTown (Pty) Ltd · dotfiles</h1>
 <p align="center"><em>Deliberate tools, precisely placed.</em></p>
 
 ---
 
 ## What this is
 
-This repository is the single source of truth for developer tooling configuration
-that should follow you everywhere — across devices, across projects, across time.
+This repository is the single source of truth for developer tooling configuration that should follow you everywhere — across devices, across projects, across time.
 
-Right now it focuses on **Claude Code global slash commands**: reusable AI prompt
-templates that encode hard-won patterns and best practices so they never have to be
-rediscovered twice. As the collection grows, this repo may expand to cover shell
-aliases, editor settings, and other configuration worth carrying.
+Right now it focuses on **Claude Code global slash commands**: reusable AI prompt templates that encode hard-won patterns and best practices so they never have to be rediscovered twice. As the collection grows, this repo may expand to cover shell aliases, editor settings, and other configuration worth carrying.
 
 Everything here is intentional. Nothing is committed by accident.
 
